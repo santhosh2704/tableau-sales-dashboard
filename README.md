@@ -47,10 +47,14 @@ This project aims to answer important business questions, including:
 # 📂 Project Structure
 
 ```text
-E:\Projects\Tableau_Sales_Dashboard
+Tableau-Sales-Dashboard/
 │
-├── Data/
-│   └── Sample_Superstore.xlsx
+├── data/
+│   └── datasets/
+│       ├── Customers.csv
+│       ├── Location.csv
+│       ├── Orders.csv
+│       └── Products.csv
 │
 ├── images/
 │   ├── sales-analysis.png
@@ -61,10 +65,10 @@ E:\Projects\Tableau_Sales_Dashboard
 │       ├── Icon - Filter Hidden.png
 │       ├── Icon - Filter Shown.png
 │       ├── Icon - Logo.png
-│       ├── Icon - Sales Dashboard (active).png
+│       ├── Icon - Sales Dashboard(active).png
 │       └── Icon - Sales Dashboard.png
 │
-├── Tableau_Sales_Dashboard.twbx
+├── Sales_Dashboard.twbx
 └── README.md
 
 ---
@@ -96,13 +100,13 @@ Business Insights & Decision Making
 
 ## Sales Dashboard
 
-![Sales Dashboard](image/sales_dashboard.png)
+![Sales Dashboard](images/sales-analysis.png)
 
 ---
 
 ## Customer Dashboard
 
-![Customer Dashboard](image/customer_dashboard.png)
+![Customer Dashboard](images/customer-analysis.png)
 
 ---
 
